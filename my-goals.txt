@@ -1,0 +1,5 @@
+My AI Learning Goals - June 2026
+
+1. Understand how large language models (LLMs) work, including transformers and attention mechanisms.
+2. Learn how to build and deploy an AI-powered application using the Claude API.
+3. Explore prompt engineering techniques to get better results from AI models.
